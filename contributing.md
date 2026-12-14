@@ -188,4 +188,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Gray Zone Warfare · Updated 2026-12-13 · Shared under the MIT License*
+*Gray Zone Warfare · Updated 2026-12-14 · Shared under the MIT License*
